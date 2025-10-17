@@ -12,6 +12,8 @@ export default async function HomePage() {
   const payloadConfig = await config
   const payload = await getPayload({ config: payloadConfig })
   const { user } = await payload.auth({ headers })
+  
+  
 
   const fileURL = `vscode://file/${fileURLToPath(import.meta.url)}`
 
